@@ -46,6 +46,7 @@
 - [figures/](figures/) - сохранённые графики итогового ноутбука
 - [artifacts/stage4_summary.json](artifacts/stage4_summary.json) - сводка финальных метрик
 - [presentation/NFL_BDB2027_ML_Defense.pptx](presentation/NFL_BDB2027_ML_Defense.pptx) - презентация к защите (11 слайдов)
+- [presentation/NFL_BDB2027_presentation.html](presentation/NFL_BDB2027_presentation.html) - вторая версия презентации в HTML (12 слайдов): скачайте файл и откройте в браузере, листать стрелками или пробелом, F - на весь экран
 - [requirements.txt](requirements.txt) - зависимости Python
 
 ## Как получить данные и запустить проект
